@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership Application &amp; Cohort Slot — THE MILLIONAIRE COLLECTIVE (TMC)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#241A00',
+        'secondary': '#DAC58D',
+        'on-secondary': '#3C2F05',
+        'secondary-container': '#544519',
+        'on-secondary-container': '#F7E1A6',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'tertiary-container': '#27438A',
+        'on-tertiary-container': '#DBE1FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'success': '#6EE7B7',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#D1FAE5',
+        'warning': '#FCD34D',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'background': '#131317',
+        'on-background': '#E4E1E7',
+        'surface': '#131317',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#39393D',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1B1B1F',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#2A292E',
+        'surface-container-highest': '#353439',
+        'on-surface': '#E4E1E7',
+        'surface-variant': '#4D4635',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'inverse-surface': '#E4E1E7',
+        'inverse-on-surface': '#1B1B1F',
+        'inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+        <a href="../tmc-homepage/TmcHomepage.html" class="flex items-center gap-3">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="6" stroke="#D4AF37" stroke-width="2" fill="#0E0E12"></rect>
+            <path d="M10 13H30M20 13V28M13 28L16 19L20 25L24 19L27 28" stroke="#F2CA50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">THE MILLIONAIRE COLLECTIVE</span>
+        </a>
+        <a href="../tmc-homepage/TmcHomepage.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Overview</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-12">
+      <div class="mb-10 flex flex-col gap-3">
+        <span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">Membership Vetting &amp; Slot Selection</span>
+        <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+          Apply for TMC Membership
+        </h1>
+        <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          All applications are reviewed personally by the Founder &amp; CEO. Approved applicants gain private access to the TMC Member Portal.
+        </p>
+      </div>
+
+      <!-- Slot Selection -->
+      <section class="mb-10" aria-label="Membership Slot Selection">
+        <h2 class="font-title text-title-lg text-on-surface mb-4" data-design-text-token="title-lg">1. Select Your Membership Slot</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <button type="button" id="slot-founding" class="slot-card text-left bg-surface-container border-2 border-primary rounded-md p-6 flex flex-col gap-2 transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">TMC Founding 60</span>
+              <span id="app-f60-left" class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">60 Left</span>
+            </div>
+            <span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">KES 0 / month — Lifetime Exemption</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Reserved for the first 60 approved founding members. No monthly fee.</p>
+          </button>
+
+          <button type="button" id="slot-standard" class="slot-card text-left bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col gap-2 hover:border-primary transition-colors">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Standard Cohort Paying Slot</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Month 1 Free</span>
+            </div>
+            <span class="font-mono text-mono-md text-on-surface tabular-nums" data-design-text-token="mono-md">KES 300 / month after 1-mo free mentorship</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Includes 30-day free mentorship program, then KES 300/month billing slot.</p>
+          </button>
+        </div>
+
+        <!-- Dynamic Billing Slot Notice -->
+        <div id="paying-slot-panel" hidden class="mt-4 p-5 rounded-md bg-surface-container border border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-title text-title-md text-primary" data-design-text-token="title-md">Paying Slot &amp; M-Pesa Settlement Schedule</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Today: KES 0 (1-Month Free Mentorship Program upon CEO approval). Month 2+: KES 300/month to M-Pesa <strong class="text-on-surface">0185614712</strong>, plus 3% profit share on profitable business sales.
+            </p>
+          </div>
+          <span class="font-mono text-mono-md text-on-surface shrink-0 tabular-nums" data-design-text-token="mono-md">Due Today: KES 0</span>
+        </div>
+      </section>
+
+      <!-- Application Form -->
+      <form id="tmc-app-form" class="bg-surface-container-low border border-outline-variant rounded-md p-6 sm:p-8 flex flex-col gap-6">
+        <h2 class="font-title text-title-lg text-on-surface border-b border-outline-variant pb-4" data-design-text-token="title-lg">2. Applicant Dossier</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name *</span>
+            <input type="text" name="fullName" required placeholder="e.g. Kwame Boateng" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address *</span>
+            <input type="email" name="email" required placeholder="kwame@venture.co" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Phone Number *</span>
+            <input type="tel" name="phone" required placeholder="+254 700 000 000" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Country *</span>
+            <input type="text" name="country" required placeholder="e.g. Kenya, United Kingdom, Ghana, UAE" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Date of Birth (18+ Verification) *</span>
+            <input type="date" id="dob-input" name="dob" required class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">National ID / Passport Number (18+ Check) *</span>
+            <input type="text" name="nationalId" required placeholder="Used strictly for 18+ age verification" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Create Member Portal Password (min 6 chars) *</span>
+          <input type="password" name="password" minlength="6" required placeholder="Used to sign in once approved by the CEO" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Primary Area of Interest *</span>
+          <select name="interest" required class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            <option value>Select primary entrepreneurial track</option>
+            <option value="AI &amp; Software">Artificial Intelligence &amp; Software</option>
+            <option value="E-Commerce &amp; Brands">E-Commerce &amp; Consumer Brands</option>
+            <option value="Digital Marketing &amp; Media">Digital Marketing &amp; Agency</option>
+            <option value="FinTech &amp; Financial Literacy">FinTech &amp; Financial Systems</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Existing Business or Business Idea *</span>
+          <textarea name="idea" rows="3" required placeholder="Briefly describe your current venture or the business idea you want to build inside TMC..." class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+        </label>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Skills You Possess *</span>
+            <input type="text" name="skillsHave" required placeholder="e.g. Web dev, sales, UI design" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Skills You Want to Develop *</span>
+            <input type="text" name="skillsWant" required placeholder="e.g. AI automation, leadership, capital raising" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">What You Hope to Contribute to TMC *</span>
+          <textarea name="contribution" rows="2" required placeholder="How will other Founding 60 or cohort members benefit from your presence?" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Why Do You Want to Join THE MILLIONAIRE COLLECTIVE? *</span>
+          <textarea name="whyJoin" rows="2" required placeholder="Share your goals and expectations..." class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+        </label>
+
+        <!-- TMC Paying Policy & M-Pesa Settlement -->
+        <div class="p-5 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-primary" data-design-text-token="title-md">TMC Paying Policy &amp; Revenue Share</span>
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">M-Pesa: 0185614712</span>
+          </div>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-on-surface-variant">
+            <li data-design-text-token="body-sm"><strong class="text-on-surface">1. Founding 60 Exemption:</strong> The first 60 approved members pay <strong>KES 0/month</strong> permanently.</li>
+            <li data-design-text-token="body-sm"><strong class="text-on-surface">2. Standard Monthly Fee:</strong> Subsequent members receive a <strong>1-month free mentorship program</strong>, then pay <strong>KES 300/month</strong>.</li>
+            <li data-design-text-token="body-sm"><strong class="text-on-surface">3. 3% Business Sale Profit Share:</strong> When any profitable business built within TMC is sold, TMC takes <strong>3% of the profit</strong>.</li>
+            <li data-design-text-token="body-sm"><strong class="text-on-surface">4. Official Payment Account:</strong> Both monthly fees and the 3% sale profit share are settled directly to M-Pesa account <strong class="text-primary">0185614712</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-3 pt-2 border-t border-outline-variant">
+          <label class="flex items-center gap-3 cursor-pointer">
+            <input type="checkbox" required class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary shrink-0">
+            <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">I confirm that I am <strong>18 years of age or older</strong> and my Date of Birth &amp; ID details above are accurate for verification.</span>
+          </label>
+          <label class="flex items-center gap-3 cursor-pointer">
+            <input type="checkbox" required class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary shrink-0">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">I agree to the TMC Paying Policy (KES 300/mo post-mentorship for non-Founding 60, 3% profit share on profitable business sales to M-Pesa 0185614712), Terms of Service, and Privacy Policy.</span>
+          </label>
+        </div>
+
+        <p id="age-error" hidden class="p-3 rounded bg-error-container text-on-error-container font-body text-body-sm" data-design-text-token="body-sm">
+          Membership is strictly restricted to individuals aged 18 and above. Please verify your Date of Birth.
+        </p>
+
+        <div class="pt-4 flex items-center justify-end gap-4">
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-8 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Submit Application</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Submitted Confirmation -->
+      <section id="app-success" hidden class="bg-surface-container border border-primary rounded-md p-8 text-center flex flex-col items-center gap-4">
+        <span class="material-symbols-outlined text-primary text-display-lg" aria-hidden="true">verified</span>
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Application Submitted to the CEO</h2>
+        <p class="font-body text-body-md text-on-surface-variant max-w-lg" data-design-text-token="body-md">
+          Your dossier has been queued in the CEO Admin Console for personal review. Once approved, you can sign in using your email and password.
+        </p>
+        <span id="ref-id" class="font-mono text-mono-md text-primary" data-design-text-token="mono-md">REF: TMC-2026-001</span>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <a href="../tmc-homepage/TmcHomepage.html" class="px-5 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-primary">Back to Homepage</a>
+          <a href="../tmc-auth/TmcAuth.html" class="px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container">Member Login</a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var STORE_KEY = 'tmc_platform_v1';
+      function getStore() {
+        try {
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return {
+          foundingClaimed: 0,
+          standardMembers: 0,
+          applications: [],
+          mentors: [],
+          ideas: [],
+          projects: [],
+          announcements: []
+        };
+      }
+      function saveStore(data) {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(data)); } catch (e) {}
+      }
+
+      var store = getStore();
+      var leftBadge = document.getElementById('app-f60-left');
+      if (leftBadge) {
+        var remaining = Math.max(0, 60 - (store.foundingClaimed || 0));
+        leftBadge.textContent = remaining + ' Left';
+      }
+
+      var selectedSlot = 'founding';
+      var slotFounding = document.getElementById('slot-founding');
+      var slotStandard = document.getElementById('slot-standard');
+      var payingPanel = document.getElementById('paying-slot-panel');
+      var form = document.getElementById('tmc-app-form');
+      var success = document.getElementById('app-success');
+
+      function selectSlot(type) {
+        selectedSlot = type;
+        if (type === 'founding') {
+          slotFounding.classList.add('border-2', 'border-primary', 'bg-surface-container');
+          slotFounding.classList.remove('border-outline-variant', 'bg-surface-container-low');
+          slotStandard.classList.remove('border-2', 'border-primary', 'bg-surface-container');
+          slotStandard.classList.add('border', 'border-outline-variant', 'bg-surface-container-low');
+          payingPanel.setAttribute('hidden', '');
+        } else {
+          slotStandard.classList.add('border-2', 'border-primary', 'bg-surface-container');
+          slotStandard.classList.remove('border-outline-variant', 'bg-surface-container-low');
+          slotFounding.classList.remove('border-2', 'border-primary', 'bg-surface-container');
+          slotFounding.classList.add('border', 'border-outline-variant', 'bg-surface-container-low');
+          payingPanel.removeAttribute('hidden');
+        }
+      }
+
+      if (slotFounding && slotStandard) {
+        slotFounding.addEventListener('click', function () { selectSlot('founding'); });
+        slotStandard.addEventListener('click', function () { selectSlot('standard'); });
+      }
+
+      if (form && success) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var dobVal = document.getElementById('dob-input').value;
+          var ageError = document.getElementById('age-error');
+          if (dobVal) {
+            var dob = new Date(dobVal);
+            var today = new Date();
+            var age = today.getFullYear() - dob.getFullYear();
+            var m = today.getMonth() - dob.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < dob.getDate())) {
+              age--;
+            }
+            if (age < 18) {
+              ageError.removeAttribute('hidden');
+              return;
+            }
+          }
+          ageError.setAttribute('hidden', '');
+
+          var fd = new FormData(form);
+          var current = getStore();
+          current.applications = current.applications || [];
+          var refNum = String(current.applications.length + 1).padStart(3, '0');
+          var refCode = 'TMC-2026-' + refNum;
+
+          current.applications.unshift({
+            id: refCode,
+            fullName: fd.get('fullName'),
+            email: String(fd.get('email') || '').trim().toLowerCase(),
+            phone: fd.get('phone'),
+            country: fd.get('country'),
+            dob: fd.get('dob'),
+            nationalId: fd.get('nationalId'),
+            password: fd.get('password'),
+            interest: fd.get('interest'),
+            idea: fd.get('idea'),
+            skillsHave: fd.get('skillsHave'),
+            skillsWant: fd.get('skillsWant'),
+            contribution: fd.get('contribution'),
+            whyJoin: fd.get('whyJoin'),
+            requestedSlot: selectedSlot,
+            assignedSlot: null,
+            status: 'pending',
+            submittedAt: new Date().toISOString().slice(0, 10)
+          });
+          saveStore(current);
+
+          var refEl = document.getElementById('ref-id');
+          if (refEl) refEl.textContent = 'REF: ' + refCode;
+
+          form.setAttribute('hidden', '');
+          success.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

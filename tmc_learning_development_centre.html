@@ -1,0 +1,421 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning &amp; Development Centre — THE MILLIONAIRE COLLECTIVE (TMC)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#241A00',
+        'secondary': '#DAC58D',
+        'on-secondary': '#3C2F05',
+        'secondary-container': '#544519',
+        'on-secondary-container': '#F7E1A6',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'tertiary-container': '#27438A',
+        'on-tertiary-container': '#DBE1FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'success': '#6EE7B7',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#D1FAE5',
+        'warning': '#FCD34D',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'background': '#131317',
+        'on-background': '#E4E1E7',
+        'surface': '#131317',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#39393D',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1B1B1F',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#2A292E',
+        'surface-container-highest': '#353439',
+        'on-surface': '#E4E1E7',
+        'surface-variant': '#4D4635',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'inverse-surface': '#E4E1E7',
+        'inverse-on-surface': '#1B1B1F',
+        'inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Member Portal Header (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <a href="../tmc-homepage/TmcHomepage.html" class="flex items-center gap-3 min-w-0">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="36" height="36" rx="6" stroke="#D4AF37" stroke-width="2" fill="#0E0E12"></rect>
+            <path d="M10 13H30M20 13V28M13 28L16 19L20 25L24 19L27 28" stroke="#F2CA50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">TMC PORTAL</span>
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Member Syndicate</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Member Portal Navigation">
+          <a href="../tmc-member-dashboard/TmcMemberDashboard.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Member Dashboard</a>
+          <a href="../tmc-ideas-hub/TmcIdeasHub.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Business Ideas Hub</a>
+          <a href="../tmc-projects-hub/TmcProjectsHub.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">Projects &amp; Video Clips</a>
+          <a href="#learning-tracks" class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Learning Centre</a>
+        </nav>
+
+        <a href="../tmc-member-dashboard/TmcMemberDashboard.html" class="inline-flex items-center justify-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+          <span data-design-text-token="label-lg">My Progress</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col gap-8">
+
+      <!-- Page Intro & Track Filters -->
+      <section class="flex flex-col gap-6 border-b border-outline-variant pb-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">1-Month Free Mentorship &amp; Curriculum</span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg-mobile">
+              Learning &amp; Development Centre
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Practical playbooks, digital skill modules, and CEO-approved visiting mentor video workshops built for real execution.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="px-3 py-1.5 rounded bg-surface-container border border-outline-variant font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">
+              <strong id="completed-count">0</strong> / 6 Modules Completed
+            </span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Curriculum Tracks">
+          <button type="button" data-track="all" class="track-btn px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-md" data-design-text-token="label-md">All Tracks</button>
+          <button type="button" data-track="Strategy" class="track-btn px-3.5 py-1.5 rounded bg-surface-container text-on-surface-variant font-label text-label-md hover:text-on-surface" data-design-text-token="label-md">Startup &amp; Strategy</button>
+          <button type="button" data-track="Tech &amp; AI" class="track-btn px-3.5 py-1.5 rounded bg-surface-container text-on-surface-variant font-label text-label-md hover:text-on-surface" data-design-text-token="label-md">Tech &amp; AI</button>
+          <button type="button" data-track="Finance &amp; Growth" class="track-btn px-3.5 py-1.5 rounded bg-surface-container text-on-surface-variant font-label text-label-md hover:text-on-surface" data-design-text-token="label-md">Finance &amp; Growth</button>
+        </div>
+      </section>
+
+      <!-- Active Lesson Preview Drawer (Hidden until a module is opened) -->
+      <section id="lesson-preview" hidden class="bg-surface-container-low border border-primary rounded-md p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex items-start justify-between gap-4 border-b border-outline-variant pb-4">
+          <div class="flex flex-col gap-1">
+            <span id="preview-track" class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Track</span>
+            <h2 id="preview-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Module Title</h2>
+          </div>
+          <button id="close-preview" type="button" aria-label="Close lesson preview" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container text-on-surface border border-outline-variant hover:border-primary shrink-0">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+
+        <p id="preview-summary" class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md"></p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-4 rounded bg-surface-container border border-outline-variant flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Lesson 01</span>
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Core Framework &amp; Case Study</span>
+          </div>
+          <div class="p-4 rounded bg-surface-container border border-outline-variant flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Lesson 02</span>
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Execution Worksheet &amp; Metrics</span>
+          </div>
+          <div class="p-4 rounded bg-surface-container border border-outline-variant flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Mentorship</span>
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Live Q&amp;A Video Replay</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curriculum Grid -->
+      <section id="learning-tracks" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod1" data-track="Finance &amp; Growth" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Finance &amp; Growth</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Financial Management &amp; Unit Economics</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Master cashflow forecasting, pricing margins, CAC/LTV ratios, and sustainable reinvestment.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="Financial Management &amp; Unit Economics" data-track="Finance &amp; Growth" data-summary="Build a 12-month cashflow model, calculate real customer acquisition payback, and structure KES pricing tiers for profitability.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod2" data-track="Tech &amp; AI" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">Tech &amp; AI</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">AI Workflow Automation for Founders</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Deploy practical AI agents for customer onboarding, document triage, and lean team operations.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="AI Workflow Automation for Founders" data-track="Tech &amp; AI" data-summary="Learn how to automate repetitive back-office tasks without expanding headcount.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod3" data-track="Strategy" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Startup &amp; Strategy</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Customer Discovery &amp; MVP Validation</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Validate real willingness to pay before writing code or committing capital to inventory.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="Customer Discovery &amp; MVP Validation" data-track="Startup &amp; Strategy" data-summary="Run structured 15-minute discovery interviews, design pre-order tests, and avoid building unrequested features.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod4" data-track="Finance &amp; Growth" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Finance &amp; Growth</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Digital Marketing &amp; B2B Distribution</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Build repeatable inbound funnels, outbound LinkedIn/WhatsApp sequences, and partner channels.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="Digital Marketing &amp; B2B Distribution" data-track="Finance &amp; Growth" data-summary="Turn product video clips into high-converting B2B outreach assets and measure channel ROI.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod5" data-track="Tech &amp; AI" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">Tech &amp; AI</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Product Design &amp; Rapid Prototyping</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Translate venture ideas into clean user flows, interactive prototypes, and testable interfaces.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="Product Design &amp; Rapid Prototyping" data-track="Tech &amp; AI" data-summary="Scope your v1 interface, eliminate visual clutter, and record crisp 60-second demo clips for the Projects Hub.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+        <article class="module-card bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col justify-between gap-5" data-mod="mod6" data-track="Strategy" data-completed="false">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Startup &amp; Strategy</span>
+              <span class="status-pill font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">Not Started</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Co-Founder Equity, Pitching &amp; Governance</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Structure vesting schedules, collaboration agreements, and crisp 3-minute syndicate pitches.</p>
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-4 border-t border-outline-variant">
+            <button type="button" class="btn-open-lesson font-label text-label-md text-primary hover:underline" data-title="Co-Founder Equity, Pitching &amp; Governance" data-track="Strategy" data-summary="Protect syndicate partnerships with clear milestone vesting, role definitions, and transparent cap tables.">Open Module →</button>
+            <button type="button" class="btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container">Mark Complete</button>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var DB_KEY = 'tmc_platform_v1';
+      function getDb() {
+        try {
+          var raw = localStorage.getItem(DB_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return { foundingClaimed: 0, standardMembers: 0, applications: [], mentors: [], ideas: [], projects: [], announcements: [], learningProgress: {} };
+      }
+      function saveDb(db) {
+        localStorage.setItem(DB_KEY, JSON.stringify(db));
+      }
+
+      var preview = document.getElementById('lesson-preview');
+      var previewTitle = document.getElementById('preview-title');
+      var previewTrack = document.getElementById('preview-track');
+      var previewSummary = document.getElementById('preview-summary');
+      var completedCountEl = document.getElementById('completed-count');
+
+      document.getElementById('close-preview').addEventListener('click', function () {
+        preview.hidden = true;
+      });
+
+      document.querySelectorAll('.track-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var t = btn.getAttribute('data-track');
+          document.querySelectorAll('.track-btn').forEach(function (b) {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+          btn.classList.add('bg-primary', 'text-on-primary');
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+
+          document.querySelectorAll('.module-card').forEach(function (card) {
+            card.hidden = !(t === 'all' || card.getAttribute('data-track') === t);
+          });
+        });
+      });
+
+      function applyCardState(card, done) {
+        var pill = card.querySelector('.status-pill');
+        var btn = card.querySelector('.btn-toggle-done');
+        card.setAttribute('data-completed', done ? 'true' : 'false');
+        if (done) {
+          pill.textContent = 'Completed';
+          pill.className = 'status-pill font-mono text-mono-sm text-success';
+          btn.textContent = 'Done ✓';
+          btn.className = 'btn-toggle-done px-3 py-1.5 rounded bg-surface-container border border-outline-variant font-label text-label-sm text-success';
+        } else {
+          pill.textContent = 'Not Started';
+          pill.className = 'status-pill font-mono text-mono-sm text-on-surface-variant';
+          btn.textContent = 'Mark Complete';
+          btn.className = 'btn-toggle-done px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container';
+        }
+      }
+
+      function updateCompletedCount() {
+        var count = 0;
+        var db = getDb();
+        db.learningProgress = db.learningProgress || {};
+        document.querySelectorAll('.module-card').forEach(function (c) {
+          var modKey = c.getAttribute('data-mod');
+          var isDone = c.getAttribute('data-completed') === 'true';
+          db.learningProgress[modKey] = isDone;
+          if (isDone) count++;
+        });
+        saveDb(db);
+        completedCountEl.textContent = String(count);
+      }
+
+      var initialDb = getDb();
+      var savedProg = initialDb.learningProgress || {};
+      var initCount = 0;
+      document.querySelectorAll('.module-card').forEach(function (card) {
+        var modKey = card.getAttribute('data-mod');
+        var isDone = !!savedProg[modKey];
+        applyCardState(card, isDone);
+        if (isDone) initCount++;
+      });
+      completedCountEl.textContent = String(initCount);
+
+      document.querySelectorAll('.btn-open-lesson').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          previewTitle.textContent = btn.getAttribute('data-title');
+          previewTrack.textContent = btn.getAttribute('data-track');
+          previewSummary.textContent = btn.getAttribute('data-summary');
+          preview.hidden = false;
+          preview.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      });
+
+      document.querySelectorAll('.btn-toggle-done').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = btn.closest('.module-card');
+          var done = card.getAttribute('data-completed') === 'true';
+          applyCardState(card, !done);
+          updateCompletedCount();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visiting Mentor Application — THE MILLIONAIRE COLLECTIVE (TMC)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2CA50',
+        'on-primary': '#3C2F00',
+        'primary-container': '#D4AF37',
+        'on-primary-container': '#241A00',
+        'secondary': '#DAC58D',
+        'on-secondary': '#3C2F05',
+        'secondary-container': '#544519',
+        'on-secondary-container': '#F7E1A6',
+        'tertiary': '#BFCDFF',
+        'on-tertiary': '#082B72',
+        'tertiary-container': '#27438A',
+        'on-tertiary-container': '#DBE1FF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'success': '#6EE7B7',
+        'on-success': '#022C22',
+        'success-container': '#064E3B',
+        'on-success-container': '#D1FAE5',
+        'warning': '#FCD34D',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'background': '#131317',
+        'on-background': '#E4E1E7',
+        'surface': '#131317',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#39393D',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1B1B1F',
+        'surface-container': '#1F1F23',
+        'surface-container-high': '#2A292E',
+        'surface-container-highest': '#353439',
+        'on-surface': '#E4E1E7',
+        'surface-variant': '#4D4635',
+        'on-surface-variant': '#D0C5AF',
+        'outline': '#99907C',
+        'outline-variant': '#4D4635',
+        'inverse-surface': '#E4E1E7',
+        'inverse-on-surface': '#1B1B1F',
+        'inverse-primary': '#735C00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <a href="../tmc-homepage/TmcHomepage.html" class="flex items-center gap-3 min-w-0">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <rect x="2" y="2" width="36" height="36" rx="6" stroke="#D4AF37" stroke-width="2" fill="#0E0E12"></rect>
+            <path d="M10 13H30M20 13V28M13 28L16 19L20 25L24 19L27 28" stroke="#F2CA50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">THE MILLIONAIRE COLLECTIVE</span>
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Visiting Mentor Program</span>
+          </div>
+        </a>
+
+        <a href="../tmc-homepage/TmcHomepage.html" class="inline-flex items-center gap-2 font-label text-label-lg text-on-surface-variant hover:text-primary shrink-0" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Homepage</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col gap-8">
+
+      <!-- Intro -->
+      <section class="flex flex-col gap-3">
+        <span class="font-mono text-mono-sm text-primary uppercase tracking-wider" data-design-text-token="mono-sm">Live Video Chat Mentorship</span>
+        <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg-mobile">
+          Apply as a Visiting Mentor
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+          Share real-world operating experience with our Founding 60 and Cohort entrepreneurs through live interactive video chat sessions. Every visiting mentor proposal is reviewed and approved by the Founder &amp; CEO.
+        </p>
+      </section>
+
+      <!-- Key Expectations -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4" aria-label="Mentorship Format">
+        <div class="p-4 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Session Format</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Live Video Chat (45–60 min)</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Focused workshop followed by member Q&amp;A.</span>
+        </div>
+        <div class="p-4 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Approval Flow</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Direct CEO Review</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Queued in the CEO Console for scheduling.</span>
+        </div>
+        <div class="p-4 rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-1">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Standards</span>
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Practical Execution Only</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Actionable frameworks, no wealth guarantees.</span>
+        </div>
+      </section>
+
+      <!-- Visiting Mentor Application Form -->
+      <form id="mentor-app-form" class="bg-surface-container-low border border-outline-variant rounded-md p-6 sm:p-8 flex flex-col gap-6">
+        <h2 class="font-title text-title-lg text-on-surface border-b border-outline-variant pb-4" data-design-text-token="title-lg">Mentor Profile &amp; Video Session Proposal</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name &amp; Title *</span>
+            <input type="text" name="mentorName" required placeholder="e.g. Dr. Elena Rostova" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address *</span>
+            <input type="email" name="mentorEmail" required placeholder="elena@venture.org" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Phone / WhatsApp Number *</span>
+            <input type="tel" name="mentorPhone" required placeholder="+254 700 000 000" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Country &amp; Timezone *</span>
+            <input type="text" name="mentorCountry" required placeholder="e.g. Kenya (EAT / UTC+3)" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Current Role &amp; Organization *</span>
+            <input type="text" name="mentorRole" required placeholder="e.g. Managing Partner, Horizon Ventures" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">LinkedIn or Portfolio URL *</span>
+            <input type="url" name="mentorUrl" required placeholder="https://linkedin.com/in/yourprofile" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Mentorship Track *</span>
+            <select name="mentorTrack" required class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+              <option value>Select primary mentorship track</option>
+              <option value="Startup Creation">Startup Creation &amp; Scaling</option>
+              <option value="FinTech &amp; Finance">FinTech &amp; Unit Economics</option>
+              <option value="AI &amp; Software">AI &amp; Software Systems</option>
+              <option value="Digital Marketing">Digital Marketing &amp; B2B Sales</option>
+              <option value="Leadership">Leadership &amp; Team Operations</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Preferred Live Video Chat Window *</span>
+            <input type="text" name="mentorWindow" required placeholder="e.g. Thursdays 18:00 EAT or Saturdays 16:00 UTC" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Proposed Video Chat Session Topic *</span>
+          <input type="text" name="mentorTopic" required placeholder="e.g. Scaling SaaS &amp; B2B Distribution Across Emerging Markets" class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Session Outline &amp; Key Takeaways for Members *</span>
+          <textarea name="mentorOutline" rows="3" required placeholder="Outline what members will learn and how they can apply it immediately to their ventures..." class="px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder-outline font-body text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"></textarea>
+        </label>
+
+        <div class="flex flex-col gap-3 pt-2 border-t border-outline-variant">
+          <label class="flex items-center gap-3 cursor-pointer">
+            <input type="checkbox" required class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary shrink-0">
+            <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">I confirm that I am <strong>18 years of age or older</strong> and authorized to represent my stated credentials.</span>
+          </label>
+          <label class="flex items-center gap-3 cursor-pointer">
+            <input type="checkbox" required class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary shrink-0">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">I agree to host an ethical, practical mentorship video chat without promoting get-rich-quick schemes or guaranteed earnings.</span>
+          </label>
+        </div>
+
+        <div class="pt-4 flex items-center justify-end">
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-8 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors">
+            <span data-design-text-token="label-lg">Submit Mentor Proposal</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Submitted Confirmation -->
+      <section id="mentor-success" hidden class="bg-surface-container border border-primary rounded-md p-8 text-center flex flex-col items-center gap-4">
+        <span class="material-symbols-outlined text-primary text-display-lg" aria-hidden="true">video_call</span>
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Proposal Sent to the Founder &amp; CEO</h2>
+        <p class="font-body text-body-md text-on-surface-variant max-w-lg" data-design-text-token="body-md">
+          Your visiting mentor profile and live video chat topic have been queued for CEO approval. Once approved, your session will appear on the Member Dashboard schedule.
+        </p>
+        <span id="mentor-ref-id" class="font-mono text-mono-md text-primary" data-design-text-token="mono-md">REF: TMC-MNT-2026-001</span>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var STORE_KEY = 'tmc_platform_v1';
+      function getStore() {
+        try {
+          var raw = localStorage.getItem(STORE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return { foundingClaimed: 0, standardMembers: 0, applications: [], mentors: [], ideas: [], projects: [], announcements: [] };
+      }
+      function saveStore(d) {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(d)); } catch (e) {}
+      }
+
+      var form = document.getElementById('mentor-app-form');
+      var success = document.getElementById('mentor-success');
+      if (form && success) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var fd = new FormData(form);
+          var store = getStore();
+          store.mentors = store.mentors || [];
+          var refCode = 'TMC-MNT-2026-' + String(store.mentors.length + 1).padStart(3, '0');
+          store.mentors.unshift({
+            id: refCode,
+            name: fd.get('mentorName'),
+            email: fd.get('mentorEmail'),
+            phone: fd.get('mentorPhone'),
+            country: fd.get('mentorCountry'),
+            role: fd.get('mentorRole'),
+            url: fd.get('mentorUrl'),
+            track: fd.get('mentorTrack'),
+            window: fd.get('mentorWindow'),
+            topic: fd.get('mentorTopic'),
+            outline: fd.get('mentorOutline'),
+            status: 'pending'
+          });
+          saveStore(store);
+          var refEl = document.getElementById('mentor-ref-id');
+          if (refEl) refEl.textContent = 'REF: ' + refCode;
+          form.setAttribute('hidden', '');
+          success.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
